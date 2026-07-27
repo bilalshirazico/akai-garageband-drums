@@ -1,195 +1,185 @@
-# Akai MPK Mini MK3 - GarageBand Drum Preset Mapping (macOS & iPadOS)
+# Akai MPK Mini MK3 — GarageBand Drum Preset Mapping (macOS & iPadOS)
 
 Custom, ready-to-import program presets (`.mpkmini3`) for the Akai MPK Mini MK3 that map the 8 pads ergonomically to work seamlessly with GarageBand's default drum kits on **both iPadOS (iOS) and macOS**.
 
 > [!NOTE]
-> GarageBand uses the exact same MIDI sound sampler engine on both Mac and iPad. Once these presets are uploaded to your MPK Mini MK3 controller, it works plug-and-play across both platforms!
+> GarageBand uses the exact same MIDI drum sampler engine on both Mac and iPad. Once these presets are loaded onto your MPK Mini MK3 hardware, it works plug-and-play on both platforms — no software or configuration needed on the iPad side.
 
 ---
 
 ## 💾 Download Preset Files
 
-This repository provides **two distinct presets** tailored to the two main drum kit types. You can download them directly below:
+This project provides **two presets** tailored to the two main drum kit types:
 
-1.  👉 **[Download GarageBandDrums.mpkmini3 (Acoustic Kit Preset)](https://raw.githubusercontent.com/bilalshirazi/akai-mpk-mini-garageband-drums/main/GarageBandDrums.mpkmini3)** (Right-click -> *Save Link As...*)
-    *   *Best for: Acoustic kits like SoCal, Classic Rock, etc.*
-    *   *Saves to: **Program Slot 1** (`GB DRUMS`)*
-2.  👉 **[Download GarageBandBeats.mpkmini3 (Drum Machine Preset)](https://raw.githubusercontent.com/bilalshirazi/akai-mpk-mini-garageband-drums/main/GarageBandBeats.mpkmini3)** (Right-click -> *Save Link As...*)
-    *   *Best for: Electronic kits like Classic Drum Machine (808), Trap Door, House, etc.*
-    *   *Saves to: **Program Slot 2** (`GB BEATS`)*
+1. 👉 **[Download GarageBandDrums.mpkmini3 (Acoustic Kit)](https://raw.githubusercontent.com/bilalshirazi/akai-mpk-mini-garageband-drums/main/GarageBandDrums.mpkmini3)** — Right-click → *Save Link As...*
+   * *Best for: SoCal, Classic Studio Kit, Classic Rock, etc.*
+   * *Load into: **Program Slot 1** (`GB DRUMS`)*
+2. 👉 **[Download GarageBandBeats.mpkmini3 (Drum Machine)](https://raw.githubusercontent.com/bilalshirazi/akai-mpk-mini-garageband-drums/main/GarageBandBeats.mpkmini3)** — Right-click → *Save Link As...*
+   * *Best for: Classic Drum Machine (808), Trap Door, House, etc.*
+   * *Load into: **Program Slot 2** (`GB BEATS`)*
 
-*To switch between them in real-time, press and hold the physical **`Favorites`** button on your controller, then press **`Pad 1`** or **`Pad 2`**.*
-
----
-
-## 🎨 Visual Drum Maps (Pads & Keys)
-
-### 1. Acoustic Drum Kit Layout (GB DRUMS - Program 1)
-*Optimized for acoustic playing, putting Kick, Snare, Closed Hat, and Open Hat on the bottom row, and Toms/Crash/Clap on the top row.*
-
-![Akai MPK Mini MK3 Labeled Drum Map](mpk_mini_drum_map.png)
-
-### 2. Electronic Drum Machine Layout (GB BEATS - Program 2)
-*Optimized for electronic drum machines, putting Kick, Snare, Closed Hat, and Open Hat on the bottom row, and Rimshot, Clap, Cowbell, and Maracas on the top row.*
-
-![iPad Drum Machine Map](mpk_mini_ipad_grid_map.png)
+To switch between them live: hold **`Favorites`** → press **`Pad 1`** (Acoustic) or **`Pad 2`** (Electronic).
 
 ---
 
-## 🛠️ The Problem
+## 🎨 Visual Drum Maps
 
-By default, the factory presets on the Akai MPK Mini MK3 split the drum kit across two pad banks (Bank A and Bank B):
-- **Bank B** contained the lower drum elements (Kick, Snare, Closed Hi-Hat).
-- **Bank A** (which is active by default when the controller powers on) only contained auxiliary elements (Toms, Crash, open hat, etc.).
+### 1. Acoustic Kit Layout (GB DRUMS — Program 1)
 
-This made playing standard beats impossible without constantly toggling between Bank A and Bank B. Having a dual-preset setup allows you to play either acoustic or electronic kits fully on a single bank without toggling.
+![GB DRUMS Layout](mpk_mini_drum_map.png)
+
+### 2. Drum Machine Layout (GB BEATS — Program 2)
+
+![GB BEATS Layout](mpk_mini_ipad_grid_map.png)
+
+---
+
+## 🛠️ The Problem This Solves
+
+By default, Akai's factory preset splits the drum kit across two pad banks:
+- **Bank B** has the lower drum elements (Kick, Snare, Closed Hi-Hat)
+- **Bank A** (the default active bank) only has auxiliary elements (Toms, etc.)
+
+This means you can't play a basic beat without constantly toggling banks. Our presets put **all essential sounds on Bank A** so you can play complete grooves on a single bank.
 
 ---
 
 ## 🥁 Pad Layout Details
 
-### Acoustic Preset (`GB DRUMS`) Layout:
-- **Pad 1**: Kick (36) | **Pad 2**: Snare (38) | **Pad 3**: Closed Hat (42) | **Pad 4**: Open Hat (46)
-- **Pad 5**: Floor Tom (41) | **Pad 6**: Hi-Mid Tom (48) | **Pad 7**: Crash Cymbal (49) | **Pad 8**: Clap (39)
+Both presets share the **same bottom row** (the core beat), and differ on the **top row** (fills & accents):
 
-### Drum Machine Preset (`GB BEATS`) Layout:
-- **Pad 1**: Kick (36) | **Pad 2**: Snare (38) | **Pad 3**: Closed Hat (42) | **Pad 4**: Open Hat (46)
-- **Pad 5**: Rimshot (37) | **Pad 6**: Hand Clap (39) | **Pad 7**: Cowbell (56) | **Pad 8**: Maracas (50)
+### Acoustic Kit (`GB DRUMS`) — Bank A:
+
+| Position | Pad 1 | Pad 2 | Pad 3 | Pad 4 |
+| :--- | :---: | :---: | :---: | :---: |
+| **Top Row** | Floor Tom (41) | Hi-Mid Tom (48) | Crash (49) | **Ride (51)** |
+| **Bottom Row** | Kick (36) | Snare (38) | Closed HH (42) | Open HH (46) |
+
+### Drum Machine (`GB BEATS`) — Bank A:
+
+| Position | Pad 5 | Pad 6 | Pad 7 | Pad 8 |
+| :--- | :---: | :---: | :---: | :---: |
+| **Top Row** | Rimshot (37) | Hand Clap (39) | Cowbell (56) | **High Tom (50)** |
+| **Bottom Row** | Kick (36) | Snare (38) | Closed HH (42) | Open HH (46) |
 
 ---
 
 ## 🎹 Using the Keyboard Keys for Drums
 
-To play drum parts using the actual keys on your keyboard, you must transpose the keyboard down so the keys fall into the drum range (MIDI Octave 2).
-- **Setup**: Press the **`Octave Down`** button on your controller **once** (so that it lights or indicates **`OCT -1`**).
+Press the **`Octave Down`** button **once** (`OCT -1`) to transpose the keys into the drum range.
 
-### How to Find the Keys on Your Keyboard
-If you aren't familiar with musical note names (C, D, E, F, G, A, B), here is a simple way to find them on your MPK Mini's physical keys (starting from the far left):
+### How to Find the Keys
 
-*   **Key 1 (C)**: The far-left white key (located immediately to the left of the group of **2 black keys**).
-*   **Key 2 (D)**: The white key directly between the group of **2 black keys**.
-*   **Key 3 (E)**: The white key immediately to the right of the group of **2 black keys**.
-*   **Key 4 (F)**: The white key immediately to the left of the group of **3 black keys**.
-*   **Key 5 (G)**: The white key between the 1st and 2nd black keys in the group of **3 black keys**.
-*   **Key 6 (A)**: The white key between the 2nd and 3rd black keys in the group of **3 black keys**.
-*   **Key 7 (B)**: The white key immediately to the right of the group of **3 black keys**.
+| Key | Note Name | Position on Keyboard |
+| :--- | :---: | :--- |
+| **Key 1** | C | Far-left white key (left of the 2 black keys) |
+| **Key 2** | D | White key between the 2 black keys |
+| **Key 3** | E | White key right of the 2 black keys |
+| **Key 4** | F | White key left of the 3 black keys |
+| **Key 5** | G | White key between 1st & 2nd of the 3 black keys |
+| **Key 6** | A | White key between 2nd & 3rd of the 3 black keys |
+| **Key 7** | B | White key right of the 3 black keys |
 
-### Keyboard Key to Drum Map
-- **The White Keys** (from left to right) will trigger:
-  1. **Key 1 (C)**: Kick (36)
-  2. **Key 2 (D)**: Snare (38)
-  3. **Key 3 (E)**: Electric Snare (40)
-  4. **Key 4 (F)**: Low Floor Tom (41)
-  5. **Key 5 (G)**: Mid Floor Tom (43)
-  6. **Key 6 (A)**: High Floor Tom (45)
-  7. **Key 7 (B)**: Low-Mid Tom (47)
-- **The Black Keys** (from left to right) will trigger:
-  - **Key C# (between 1 & 2)**: Side Stick / Rimshot (37)
-  - **Key D# (between 2 & 3)**: Hand Clap (39)
-  - **Key F# (between 4 & 5)**: Closed Hi-Hat (42)
-  - **Key G# (between 5 & 6)**: Pedal Hi-Hat (44)
-  - **Key A# (between 6 & 7)**: Open Hi-Hat (46)
+### Key-to-Drum Mapping (with OCT -1)
+
+**White Keys:**
+
+| Key 1 (C) | Key 2 (D) | Key 3 (E) | Key 4 (F) | Key 5 (G) | Key 6 (A) | Key 7 (B) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Kick (36) | Snare (38) | Elec Snare (40) | Floor Tom (41) | Mid Tom (43) | High Tom (45) | Low-Mid Tom (47) |
+
+**Black Keys:**
+
+| C# | D# | F# | G# | A# |
+| :---: | :---: | :---: | :---: | :---: |
+| Rimshot (37) | Hand Clap (39) | Closed HH (42) | Pedal HH (44) | Open HH (46) |
 
 ---
 
 ## 🎶 Classic Beats Practice Guide
 
-Here is how to play 4 classic beats on your pads or keys.
-
-### 1. The Classic Rock Backbeat (4/4)
-- **Tempo**: 100 - 120 BPM
-- **Instruments**: Kick, Snare, Closed Hi-Hat
+### 1. Rock Backbeat (100–120 BPM)
 
 | Count | 1 | & | 2 | & | 3 | & | 4 | & |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Hi-Hat (Pad 3 / Key F#)** | X | X | X | X | X | X | X | X |
-| **Snare (Pad 2 / Key 2)** | | | X | | | | X | |
-| **Kick (Pad 1 / Key 1)** | X | | | | X | | | |
+| **Hi-Hat (Pad 3)** | X | X | X | X | X | X | X | X |
+| **Snare (Pad 2)** | | | X | | | | X | |
+| **Kick (Pad 1)** | X | | | | X | | | |
 
-*   **How to play**: Keep a steady "tick-tick-tick" on the Hi-Hat. Tap the Kick on beats 1 and 3, and hit the Snare on beats 2 and 4.
+Steady hi-hats, kick on 1 & 3, snare on 2 & 4.
 
 ---
 
-### 2. Boom-Bap Hip-Hop Groove
-- **Tempo**: 85 - 95 BPM
-- **Instruments**: Kick, Snare, Closed Hi-Hat, Open Hi-Hat
+### 2. Boom-Bap Hip-Hop (85–95 BPM)
 
 | Count | 1 | & | 2 | & | 3 | & | 4 | & |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Hi-Hats** | Closed | Closed | Closed | Closed | Closed | Closed | Closed | Open |
-| **Snare (Pad 2 / Key 2)** | | | X | | | | X | |
-| **Kick (Pad 1 / Key 1)** | X | X | | | | X | | |
+| **Snare (Pad 2)** | | | X | | | | X | |
+| **Kick (Pad 1)** | X | X | | | | X | | |
 
-*   **How to play**: Notice the double Kick hit at the beginning ("boom-boom-bap"). The Open Hi-Hat on the "&" of 4 creates a nice breathing effect leading back to the start.
+Double kick at the start. Open hat on the "&" of 4 for the classic breathing effect.
 
 ---
 
-### 3. Reggae "One Drop" Beat
-- **Tempo**: 75 - 80 BPM
-- **Instruments**: Kick, Rimshot (Key C# or Bank B Pad 3), Closed Hi-Hat
+### 3. Reggae One Drop (75–80 BPM)
 
 | Count | 1 | & | 2 | & | 3 | & | 4 | & |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Hi-Hat (Pad 3 / Key F#)** | | X | | X | | X | | X |
+| **Hi-Hat (Pad 3)** | | X | | X | | X | | X |
 | **Rimshot (Key C#)** | | | | | X | | | |
-| **Kick (Pad 1 / Key 1)** | | | | | X | | | |
+| **Kick (Pad 1)** | | | | | X | | | |
 
-*   **How to play**: Play the Hi-Hat strictly on the offbeats (the "&" counts). Let beat 1 go by in silence, and land a heavy, unified strike on the Kick and Rimshot together on beat 3.
+Hi-hats on offbeats only. Silence on beat 1. Kick + rimshot together on beat 3.
 
 ---
 
-### 4. Drum & Bass / Jungle Beat
-- **Tempo**: 160 - 175 BPM
-- **Instruments**: Kick, Snare, Closed Hi-Hat, Open Hi-Hat
+### 4. Drum & Bass / Jungle (160–175 BPM)
 
 | Count | 1 | & | 2 | & | 3 | & | 4 | & |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Hi-Hats** | Closed | | Closed | | Closed | | Closed | Open |
-| **Snare (Pad 2 / Key 2)** | | | X | | | | X | (Ghost) |
-| **Kick (Pad 1 / Key 1)** | X | | | X | | X | | |
+| **Snare (Pad 2)** | | | X | | | | X | (Ghost) |
+| **Kick (Pad 1)** | X | | | X | | X | | |
 
-*   **How to play**: Start slow! Once you get the syncopated kicks on the "&" of 2 and 3 down, speed it up to get that rolling jungle feel.
-
----
-
-## 💡 Troubleshooting & Performance Tips
-
-*   **Why Note 35 (B1) is Silent**: In the General MIDI specification, Note 35 is "Acoustic Bass Drum" and Note 36 is "Bass Drum 1". However, **GarageBand drum kits (both acoustic like SoCal and electronic like Classic Drum Machine) leave Note 35 completely unassigned/silent** and map the main Kick sound strictly to **Note 36 (C2)**! Akai's factory default preset had Bank B Pad 1 mapped to Note 35, which is why hitting it produced no sound. We have updated Bank B Pad 1 in both presets to **Note 36** so that Pad 1 triggers the Kick drum on both Bank A and Bank B.
-*   **Bass Drum Triggering with Crash**: By default in GarageBand acoustic kits (like *SoCal*), hitting the Crash Cymbal (Pad 7 / note 49) will automatically trigger a Kick Drum (Bass Drum) sound at the same time to make the crash hit sound fuller. If you want the Crash Cymbal to play completely on its own, open **Track Settings > Recording** in GarageBand and toggle **"Bass Drum with Cymbal"** off.
-*   **No Sound on Pads**: Double-check that you have loaded the program preset and selected it on your device. Press and hold the **`Favorites`** button and strike **`Pad 1`** (for Acoustic) or **`Pad 2`** (for Electronic) to activate the preset program slot. Also, verify that the **`Bank A/B`** button is glowing **Red** (Bank A).
+Syncopated kicks on the "&" of 2 and "&" of 3. Start slow and build up speed.
 
 ---
 
-## 📥 How to Import the Program Presets
+## 💡 Troubleshooting & Tips
+
+* **Why Note 35 (B1) is Silent**: GarageBand drum kits (both acoustic and electronic) leave MIDI Note 35 completely unassigned. The Kick is mapped exclusively to **Note 36 (C2)**. Akai's factory preset had Bank B Pad 1 set to Note 35, which produced no sound. We fixed Bank B Pad 1 to **Note 36** in both presets.
+* **Bass Drum with Crash**: By default in GarageBand acoustic kits, hitting the Crash Cymbal also triggers the Kick automatically. To disable this, go to **Track Settings → Recording** and turn off **"Bass Drum with Cymbal"**.
+* **No Sound on Pads**: Verify the correct program is active (hold **`Favorites`** → press **`Pad 1`** or **`Pad 2`**). Ensure Bank A/B button is glowing **Red** (Bank A).
+
+---
+
+## 📥 How to Import the Presets
 
 1. **Close GarageBand** (to release the USB MIDI port).
 2. Open the **MPK Mini 3 Program Editor** on your Mac.
-3. Import **Program 1 (Acoustic Kit)**:
-   * Select **File > Open Program...** and choose `GarageBandDrums.mpkmini3`.
-   * In the program editor, select **Program 1** slot.
-   * Click **File > Send Program...** (or click the **S** icon next to Program 1) to send it to the hardware.
-4. Import **Program 2 (Drum Machine)**:
-   * Select **File > Open Program...** and choose `GarageBandBeats.mpkmini3`.
-   * In the program editor, select **Program 2** slot.
-   * Click **File > Send Program...** (or click the **S** icon next to Program 2) to send it to the hardware.
-5. On your keyboard: Hold **`Favorites`** and press **`Pad 1`** to play Acoustic drums, or **`Pad 2`** to play Electronic beats.
+3. **Program 1 (Acoustic)**: File → Open → `GarageBandDrums.mpkmini3` → select Program 1 slot → File → Send Program.
+4. **Program 2 (Electronic)**: File → Open → `GarageBandBeats.mpkmini3` → select Program 2 slot → File → Send Program.
+5. On your controller: hold **`Favorites`** → press **`Pad 1`** (Acoustic) or **`Pad 2`** (Electronic).
 
 ---
 
 ## 📂 Files in this Repository
 
-*   **`GarageBandDrums.mpkmini3`**: The customized preset file for acoustic kits.
-*   **`GarageBandBeats.mpkmini3`**: The customized preset file for electronic drum machines.
-*   **`Garageband.mpkmini3`**: The original, unaltered factory default preset (kept for backup).
-*   **`Untitled.mpkmini3`**: The original raw device program export.
-*   **`mpk_mini_drum_map.png`**: Visual drum mapping schematic diagram for pads and keys (Acoustic).
-*   **`mpk_mini_ipad_grid_map.png`**: Visual drum mapping diagram specifically for the iPad's 12-pad grid (Electronic).
+| File | Description |
+| :--- | :--- |
+| `GarageBandDrums.mpkmini3` | Acoustic kit preset (Program 1: `GB DRUMS`) |
+| `GarageBandBeats.mpkmini3` | Drum machine preset (Program 2: `GB BEATS`) |
+| `Garageband.mpkmini3` | Original factory preset (backup) |
+| `Untitled.mpkmini3` | Original raw device export (backup) |
+| `mpk_mini_drum_map.png` | Visual diagram — acoustic pads & keyboard keys |
+| `mpk_mini_ipad_grid_map.png` | Visual diagram — drum machine pads & iPad grid |
 
 ---
 
 ## 📚 References & Learning Resources
 
-- **YouTube Video Tutorial**: [How to Program Akai MPK for GarageBand Drums on iOS](https://www.youtube.com/watch?v=FZTibkal8d4) by Dark Roast Recording.
-- **Jamstik Setup Guide**: [How To Make Beats in GarageBand](https://jamstik.com/blogs/jamstik/garageband-drum-mapping-and-jamstik-midi-mapping).
-- **Wikipedia Reference**: [General MIDI Specification](https://en.wikipedia.org/wiki/General_MIDI#Percussion).
-- **Apple Support Guide**: [Play the Drums in GarageBand for iPad](https://support.apple.com/en-euro/guide/garageband-ipad/chs392830c2/ipados).
+- [How to Program Akai MPK for GarageBand Drums](https://www.youtube.com/watch?v=FZTibkal8d4) — YouTube tutorial by Dark Roast Recording
+- [How To Make Beats in GarageBand](https://jamstik.com/blogs/jamstik/garageband-drum-mapping-and-jamstik-midi-mapping) — Jamstik setup guide
+- [General MIDI Specification](https://en.wikipedia.org/wiki/General_MIDI#Percussion) — Wikipedia (percussion key map)
+- [Play the Drums in GarageBand for iPad](https://support.apple.com/en-euro/guide/garageband-ipad/chs392830c2/ipados) — Apple Support
