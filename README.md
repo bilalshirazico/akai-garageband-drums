@@ -151,6 +151,7 @@ Here is how to play 4 classic beats on your pads or keys.
 
 ## 💡 Troubleshooting & Performance Tips
 
+*   **Why Note 35 (B1) is Silent**: In the General MIDI specification, Note 35 is "Acoustic Bass Drum" and Note 36 is "Bass Drum 1". However, **GarageBand drum kits (both acoustic like SoCal and electronic like Classic Drum Machine) leave Note 35 completely unassigned/silent** and map the main Kick sound strictly to **Note 36 (C2)**! Akai's factory default preset had Bank B Pad 1 mapped to Note 35, which is why hitting it produced no sound. We have updated Bank B Pad 1 in both presets to **Note 36** so that Pad 1 triggers the Kick drum on both Bank A and Bank B.
 *   **Bass Drum Triggering with Crash**: By default in GarageBand acoustic kits (like *SoCal*), hitting the Crash Cymbal (Pad 7 / note 49) will automatically trigger a Kick Drum (Bass Drum) sound at the same time to make the crash hit sound fuller. If you want the Crash Cymbal to play completely on its own, open **Track Settings > Recording** in GarageBand and toggle **"Bass Drum with Cymbal"** off.
 *   **No Sound on Pads**: Double-check that you have loaded the program preset and selected it on your device. Press and hold the **`Favorites`** button and strike **`Pad 1`** (for Acoustic) or **`Pad 2`** (for Electronic) to activate the preset program slot. Also, verify that the **`Bank A/B`** button is glowing **Red** (Bank A).
 
