@@ -1,6 +1,9 @@
-# Akai MPK Mini MK3 - GarageBand Drum Preset Mapping
+# Akai MPK Mini MK3 - GarageBand Drum Preset Mapping (macOS & iPadOS)
 
-Custom, ready-to-import program presets (`.mpkmini3`) for the Akai MPK Mini MK3 that map the 8 pads ergonomically to work seamlessly with GarageBand's default drum kits.
+Custom, ready-to-import program presets (`.mpkmini3`) for the Akai MPK Mini MK3 that map the 8 pads ergonomically to work seamlessly with GarageBand's default drum kits on **both iPadOS (iOS) and macOS**.
+
+> [!NOTE]
+> GarageBand uses the exact same MIDI sound sampler engine on both Mac and iPad. Once these presets are uploaded to your MPK Mini MK3 controller, it works plug-and-play across both platforms!
 
 ---
 
