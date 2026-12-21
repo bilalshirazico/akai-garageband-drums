@@ -5,9 +5,15 @@ Free, tested presets that make Akai pad controllers play GarageBand's drum kits 
 | Controller | Folder | Presets | Extras |
 |---|---|---|---|
 | **Akai MPD218** (16 pads) | [`mpd218/`](mpd218/) | `GB-Drums.mpd218` (acoustic kits), `GB-Beats.mpd218` (808 kits) | Interactive pad map with playable beats, knobs and buttons guide, finger-drummer notes |
-| **Akai MPK Mini MK3** (8 pads) | [`mpkmini3/`](mpkmini3/) | `GarageBandDrums.mpkmini3` (acoustic), `GarageBandBeats.mpkmini3` (drum machine) | Pad maps, quick start guide |
+| **Akai MPK Mini MK3** (8 pads) | [`mpkmini3/`](mpkmini3/) | `GarageBandDrums.mpkmini3` (acoustic), `GarageBandBeats.mpkmini3` (drum machine) | Interactive pad and key map with playable beats, finger-drummer notes, quick start guide |
+
+### MPD218
 
 ![MPD218 pad map](mpd218/mpd218_pad_map.png)
+
+### MPK Mini MK3
+
+![MPK Mini pad map](mpkmini3/mpk_mini_gb_drums.png)
 
 ## How it works
 

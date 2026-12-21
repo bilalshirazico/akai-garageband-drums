@@ -7,7 +7,7 @@ Two ready-to-send presets for the MPD218's 16 pads in GarageBand on Mac and iPad
 
 Switch on the device: hold **Prog Select** and press **Pad 1** (GB Drums) or **Pad 2** (GB Beats).
 
-GB Drums The bottom row matches the MPK Mini MK3 presets in this repository, so the same fingers play the same drums on both controllers.
+The GB Drums bottom row matches the MPK Mini MK3 presets in this repository, so the same fingers play the same drums on both controllers.
 
 ![MPD218 pad map](mpd218_pad_map.png)
 
@@ -59,6 +59,10 @@ Bank C is unchanged from the factory preset.
 ---
 
 ## The problem this solves
+
+Before, with the factory layout:
+
+![MPD218 factory layout](mpd218_factory_layout.png)
 
 The factory preset (`chroma10`) sends notes 36 to 51 in order. Every pad plays a General MIDI drum, but the beat is scattered: the snare sits on pad 3, the closed hi-hat on pad 7 and the open hi-hat on pad 11, and there is no ride bell or second crash. This preset puts kick, snare and both hi-hats across the bottom row, the toms across the middle and the cymbals on top.
 
