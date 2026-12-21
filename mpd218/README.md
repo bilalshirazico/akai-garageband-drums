@@ -22,11 +22,11 @@ Laid out as the pads sit on the device (top row first):
 | | Left | | | Right |
 | :--- | :---: | :---: | :---: | :---: |
 | **Top (13-16)** | Crash (49) | Crash (49) | Ride (51) | Ride Bell (53) |
-| **Row 3 (9-12)** | Low Tom (41) | Mid Tom (45) | High Tom (48) | Rim Shot (40) |
-| **Row 2 (5-8)** | Side Stick (37) | Hand Clap (39) | Pedal Hi-Hat (44) | Kick (36) |
+| **Row 3 (9-12)** | High Tom (48) | Mid Tom (45) | Low Tom (41) | Rim Shot (40) |
+| **Row 2 (5-8)** | Side Stick (37) | Hand Clap (39) | Pedal Hi-Hat (44) | Closed Hi-Hat (42) |
 | **Bottom (1-4)** | **Kick (36)** | **Snare (38)** | **Closed Hi-Hat (42)** | **Open Hi-Hat (46)** |
 
-Every note is one that GarageBand's kits play. Two doubles are deliberate: pad 8 is a second kick for fast double kicks, and pad 14 repeats the crash because the Classic Studio Kit has only one.
+Every note is one that GarageBand's kits play. Two doubles are deliberate: pad 8 is a second closed hi-hat so fast hats can alternate fingers, and pad 14 repeats the crash because the Classic Studio Kit has only one. The toms run high to low, left to right, as on a real kit.
 
 ## GB Beats layout (Preset Slot 2)
 
@@ -137,4 +137,4 @@ The `.mpd218` file is a single MIDI SysEx message. Each of the 48 pads takes 8 b
 
 ## Finger-drummer notes
 
-The core follows the usual finger-drumming layout: kick and snare bottom-left under the left hand, hats bottom-right under the right hand, cymbals on top. Two known compromises: the toms on pads 9-11 run low to high (a real kit runs high to low, left to right), and there is only one closed-hat pad for alternating fast hats.
+The layout follows the usual finger-drumming setup: kick and snare bottom-left under the left hand, hats bottom-right under the right hand, cymbals on top. Updated 21 December 2026: the toms on pads 9-11 now run high to low like a real kit, and pad 8 is a second closed hat (it was a second kick). All 16 pads were re-read from the device after the change.

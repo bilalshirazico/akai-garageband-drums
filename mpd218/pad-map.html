@@ -170,13 +170,13 @@ footer{background:#0a0a0b;color:var(--soft)}
 <section class="band">
  <div class="wrap">
   <h2>Finger-drummer check: is this layout right?</h2>
-  <p class="lede">Mostly, yes. The core is the standard finger-drumming setup; two things a drummer would change.</p>
+  <p class="lede">Yes. The core is the standard finger-drumming setup, and two drummer fixes went in on 21 December.</p>
   <div class="fd">
    <div><h3><span class="v yes">Right</span>Kick and snare bottom-left</h3><p class="note">Pads 1 and 2 sit under your left hand at rest, the same spot as most MPC-style and finger-drumming layouts, and the same as your MPK mini preset.</p></div>
    <div><h3><span class="v yes">Right</span>Hats bottom-right</h3><p class="note">Closed and open hat on pads 3 and 4 put the timekeeping under your right hand, so both hands play a groove without moving. Pedal hat on pad 7 sits right above.</p></div>
    <div><h3><span class="v yes">Right</span>Cymbals on top</h3><p class="note">Crash on the top-left, ride and bell on the top-right, like a real kit seen from the drum stool.</p></div>
-   <div><h3><span class="v mid">Change</span>Toms run the wrong way</h3><p class="note">Pads 9 to 11 go low, mid, high. On a real kit the high tom is on the left and the floor tom on the right, so fills roll left to right. Swapping pads 9 and 11 fixes it.</p></div>
-   <div><h3><span class="v mid">Change</span>Only one closed-hat pad</h3><p class="note">Fast 16th hats are easier on two side-by-side hat pads, one per finger. Pad 8 (a spare second kick) could become a second closed hat. Note Repeat covers rolls in the meantime.</p></div>
+   <div><h3><span class="v yes">Fixed</span>Toms run high to low</h3><p class="note">Pads 9 to 11 now go high, mid, low, the way a real kit sits from the drum stool, so fills roll left to right.</p></div>
+   <div><h3><span class="v yes">Fixed</span>Two closed-hat pads</h3><p class="note">Pad 8 is now a second closed hat beside the pedal hat, so fast 16th hats can alternate two fingers. Pad 1 is the only kick; Note Repeat handles kick rolls.</p></div>
    <div><h3><span class="v yes">Fine</span>808 layout</h3><p class="note">GB Beats copies the 808 Flex screen, so it's about finding sounds by sight, not drummer ergonomics. Keep it as is.</p></div>
   </div>
  </div>
@@ -187,7 +187,7 @@ footer{background:#0a0a0b;color:var(--soft)}
   <div>
    <h2>Tested 21 December: no silent pads</h2>
    <ul class="res">
-    <li><b>Pass</b>All 16 pads send the planned notes (read from the device)</li>
+    <li><b>Pass</b>All 16 pads send the planned notes, including the new pads 8, 9 and 11 (read from the device)</li>
     <li><b>Pass</b>Mac, SoCal: every pad its own sound, matching the screen</li>
     <li><b>Pass</b>Mac, Boutique 808: no silent pads</li>
     <li><b>Pass</b>iPad, Classic Studio Kit: no silent pads (no clap in this kit, so pad 6 plays the rim shot)</li>
@@ -198,7 +198,7 @@ footer{background:#0a0a0b;color:var(--soft)}
    </ul>
   </div>
   <div>
-   <h2>What changed (12 pads)</h2>
+   <h2>What changed (13 pads)</h2>
    <div class="scroll"><table class="stack"><thead><tr><th>Pad</th><th>Before</th><th>Now</th></tr></thead><tbody id="chg"></tbody></table></div>
    <h3 style="margin-top:24px">Why these numbers</h3>
    <p class="note">General MIDI fixes which drum each note plays (36 kick, 38 snare, 42 closed hat, 46 open hat, 49 crash, 51 ride) and GarageBand follows it on Mac and iPad. The factory layout just counts 36 to 51 in order, which scatters the snare and hats and leaves out the ride bell.</p>
@@ -222,7 +222,7 @@ footer{background:#0a0a0b;color:var(--soft)}
 {
 const GM={36:'Kick',37:'Side stick',38:'Snare',39:'Clap',40:'Rim shot',41:'Low tom',42:'Closed hat',43:'Floor tom 2',44:'Pedal hat',45:'Mid tom',46:'Open hat',47:'Low-mid tom',48:'High tom',49:'Crash',50:'High tom',51:'Ride',53:'Ride bell',54:'Shaker',55:'Zone FX',56:'Cowbell',57:'Crash 2'};
 const OLD=[...Array(16)].map((_,i)=>36+i);
-const NEW=[36,38,42,46, 37,39,44,36, 41,45,48,40, 49,49,51,53];
+const NEW=[36,38,42,46, 37,39,44,42, 48,45,41,40, 49,49,51,53];
 const P={
  kick:{n:'Bass drum',notes:[36],c:'#e3262b'},
  snare:{n:'Snare',notes:[38,40],c:'#ff8a3d'},
@@ -280,7 +280,7 @@ function drawAll(){
  drawKit();drawPads();
  $('bNew').setAttribute('aria-pressed',mode==='new');
  $('bOld').setAttribute('aria-pressed',mode==='old');
- say.textContent=mode==='new'?'Now: kick, snare, closed hat, open hat across the bottom row. Pad 8 is a second kick, pad 14 a second crash.':'Before: snare on pad 3, closed hat on pad 7, open hat on pad 11, and no pad for the ride bell.';
+ say.textContent=mode==='new'?'Now: kick, snare, closed hat, open hat across the bottom row. Pads 7 and 8 above give a second closed hat, toms run high to low like a real kit.':'Before: snare on pad 3, closed hat on pad 7, open hat on pad 11, and no pad for the ride bell.';
 }
 $('chg').innerHTML=NEW.map((n,i)=>n===OLD[i]?'':`<tr><td>Pad ${i+1}</td><td class="from">${GM[OLD[i]]} (${OLD[i]})</td><td class="to">${GM[n]} (${n})</td></tr>`).join('');
 // sound
