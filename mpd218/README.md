@@ -1,6 +1,13 @@
-# Akai MPD218 - GarageBand Drum Preset (macOS & iPadOS)
+# Akai MPD218 - GarageBand Drum Presets (macOS & iPadOS)
 
-A ready-to-send preset (`GB-Drums.mpd218`) that lays out the MPD218's 16 pads for GarageBand's drum kits, acoustic and electronic, on both Mac and iPad. The bottom row matches the MPK Mini MK3 presets in this repository, so the same fingers play the same drums on both controllers.
+Two ready-to-send presets for the MPD218's 16 pads in GarageBand on Mac and iPad:
+
+- **`GB-Drums.mpd218`** (Preset Slot 1): acoustic kits such as SoCal and Classic Studio Kit.
+- **`GB-Beats.mpd218`** (Preset Slot 2): 808 kits, laid out like the iPad's 808 Flex screen.
+
+Switch on the device: hold **Prog Select** and press **Pad 1** (GB Drums) or **Pad 2** (GB Beats).
+
+GB Drums The bottom row matches the MPK Mini MK3 presets in this repository, so the same fingers play the same drums on both controllers.
 
 ![MPD218 pad map](mpd218_pad_map.png)
 
@@ -21,7 +28,22 @@ Laid out as the pads sit on the device (top row first):
 
 Every note is one that GarageBand's kits play. Two doubles are deliberate: pad 8 is a second kick for fast double kicks, and pad 14 repeats the crash because the Classic Studio Kit has only one.
 
-## Bank B (extra percussion)
+## GB Beats layout (Preset Slot 2)
+
+808 Flex on the iPad shows 12 sounds in a 4 x 3 grid. GB Beats puts the bottom three rows of pads in the same places as that screen, so the pad you hit sits where its sound sits on screen. The top row holds extras for other 808 kits.
+
+![808 Flex on iPad](ipad_808_flex_screen.png)
+
+| | Left | | | Right |
+| :--- | :---: | :---: | :---: | :---: |
+| **Top (13-16), extras** | Rim (37) | Pedal Hi-Hat (44) | Cowbell (56) | FX 2 (57) |
+| **Row 3 (9-12)** | Crash (49) | High Tom (50) | Zone FX (55) | Ride (51) |
+| **Row 2 (5-8)** | Sub Kick (53) | Shaker (54) | Closed Hi-Hat (42) | Open Hi-Hat (46) |
+| **Bottom (1-4)** | Kick (36) | Snare (38) | Clap (39) | Snare 2 (40) |
+
+Note 55 is a per-kit FX slot: Zone FX on 808 Flex, a different sound on Boutique 808. On 808 Flex, High Tom answers 50, not 48.
+
+## Bank B (extra percussion, both presets)
 
 | | Left | | | Right |
 | :--- | :---: | :---: | :---: | :---: |
@@ -50,7 +72,8 @@ GarageBand's kits follow the General MIDI percussion map on MIDI channel 10, so 
 2. Open the **MPD218 Editor** and choose **File → Open → `GB-Drums.mpd218`**.
 3. Check the window title shows `GB Drums` and pad 1 shows `NOTE:36`.
 4. Send the preset to the hardware into **Preset Slot 1**.
-5. On the MPD218, hold **Prog Select** and press **Pad 1**.
+5. Repeat with `GB-Beats.mpd218` into **Preset Slot 2** (this replaces the factory `CMajPads` preset in that slot).
+6. On the MPD218, hold **Prog Select** and press **Pad 1** or **Pad 2**.
 
 To undo, open `chroma10-factory-backup.mpd218` and send it back to Slot 1.
 
@@ -69,6 +92,9 @@ Plug the MPD218 into the iPad's USB-C port. If it does not power on, hold **Note
 | Mac: Boutique 808, every pad sounds | Pass |
 | iPad: Classic Studio Kit, every pad sounds | Pass |
 | iPad: 808 Flex, every pad sounds | Pass |
+| GB Drums on SoCal (Mac and iPad): every pad matches its on-screen drum | Pass |
+| GB Beats on iPad 808 Flex: every pad matches the screen | Pass |
+| GB Beats on Mac Boutique 808: every pad sounds | Pass |
 
 ### What we learned about GarageBand's kits
 
@@ -84,7 +110,9 @@ An earlier version used 56, 50 and 57 on pads 8, 12 and 14, which were silent on
 
 | File | Description |
 | :--- | :--- |
-| `GB-Drums.mpd218` | The preset (`GB Drums`) |
+| `GB-Drums.mpd218` | Acoustic preset (`GB Drums`, Slot 1) |
+| `GB-Beats.mpd218` | 808 preset (`GB Beats`, Slot 2) |
+| `ipad_808_flex_screen.png` | The iPad 808 Flex screen GB Beats mirrors |
 | `chroma10-factory-backup.mpd218` | The factory preset, exported from the device |
 | `pad-map.html` | Interactive pad map with playable beats |
 | `mpd218_pad_map.png` | Screenshot of the pad map |

@@ -105,11 +105,11 @@ dl{margin:0;display:grid;gap:12px}dt{font-weight:600}dd{margin:2px 0 0;color:var
 <section class="band">
  <div class="wrap duo" style="margin-top:0">
   <div>
-   <h2>The electronic kits (808)</h2>
-   <p>Boutique 808 on the Mac and 808 Flex on the iPad use the same note numbers, so the same pads play their 808 versions. The pads below are laid out like your MPD218 and show what each one plays on an 808 kit; the switch at the top changes this too.</p>
-   <p class="note">GarageBand's on-screen 808 grid can sit in a different order from your pads. Send a screenshot of the 808 Flex screen and it can be drawn here exactly as it appears.</p>
+   <h2>GB Beats: a second preset for the 808 kits</h2>
+   <p>808 Flex on the iPad has 12 sounds, three of which (Sub Kick, Shaker, Zone FX) GB Drums can't reach. GB Beats, in Preset Slot 2, puts the pads in the same rows as the 808 Flex screen, so the pad you hit is in the same place as the sound on screen. The top row holds extras for other 808 kits.</p>
+   <p class="note">Pick it with Prog Select + pad 2; Prog Select + pad 1 goes back to GB Drums. Checked by ear against the 808 Flex screen on 21 December.</p>
   </div>
-  <div class="e808"><div class="devtop"><span>808 kit</span><span id="emode">Now</span></div><div class="egrid" id="egrid"></div></div>
+  <div class="e808"><div class="devtop"><span>GB Beats on 808 Flex</span><span id="emode">Now</span></div><div class="egrid" id="egrid"></div></div>
  </div>
 </section>
 
@@ -133,12 +133,15 @@ dl{margin:0;display:grid;gap:12px}dt{font-weight:600}dd{margin:2px 0 0;color:var
     <li><b>Pass</b>Mac, Boutique 808: no silent pads</li>
     <li><b>Pass</b>iPad, Classic Studio Kit: no silent pads (it has no clap, so pad 6 plays the rim shot like pad 12)</li>
     <li><b>Pass</b>iPad, 808 Flex: no silent pads (no ride bell, so pad 16 plays a tom-like sound)</li>
+    <li><b>Pass</b>GB Beats on iPad 808 Flex: pads match the screen, including Sub Kick, Shaker, Zone FX and High Tom (note 50)</li>
+    <li><b>Pass</b>GB Beats on Mac Boutique 808: every pad sounds (pad 11 plays that kit's own FX sound)</li>
+    <li><b>Pass</b>GB Drums on SoCal, Mac and iPad: every pad matches its on-screen drum</li>
     </ul>
   </div>
   <div>
    <h2>Where things are</h2>
    <dl>
-    <div><dt>On the MPD218</dt><dd>GB Drums in Preset Slot 1. Hold Prog Select and tap pad 1 to pick it.</dd></div>
+    <div><dt>On the MPD218</dt><dd>GB Drums in Preset Slot 1 (acoustic kits), GB Beats in Slot 2 (808 kits). Hold Prog Select and tap pad 1 or pad 2.</dd></div>
     <div><dt>GB-Drums.mpd218 (Downloads)</dt><dd>The new preset. Open it in the MPD218 Editor and send it again any time.</dd></div>
     <div><dt>sample.mpd218 (Downloads)</dt><dd>The factory chroma10 preset, your undo button.</dd></div>
     <div><dt>Bank B</dt><dd>Extra percussion: second snare, more toms, tambourine, woodblocks, bongos, congas, splash, shaker. Press Pad Bank to switch.</dd></div>
@@ -221,9 +224,11 @@ function drawPads(){
  const miss=[53].filter(n=>!L().includes(n)).map(n=>GM[n]);
  document.getElementById('exnote').textContent=miss.length?`The factory layout has no ${miss.join(' or ')}, and spends pads on a second snare and extra toms.`:'Pads not on the kit picture: tap to hear them.';
 }
+const BEATS_MAP=[[36,'Kick'],[38,'Snare'],[39,'Clap'],[40,'Snare 2'],[53,'Sub Kick'],[54,'Shaker'],[42,'Closed Hi-Hat'],[46,'Open Hi-Hat'],[49,'Crash'],[50,'High Tom'],[55,'Zone FX'],[51,'Ride'],[37,'Rim (extra)'],[44,'Pedal hat (extra)'],[56,'Cowbell (extra)'],[57,'FX 2 (extra)']];
+const BC={36:'#e04fd0',53:'#e04fd0',38:'#f0a23a',40:'#f0a23a',39:'#f0a23a',54:'#9b6bf2',42:'#3cc6c6',46:'#3cc6c6',49:'#3cc6c6',51:'#3cc6c6',50:'#3fbf4f',55:'#4a8cf0'};
 function drawE(){
- document.getElementById('egrid').innerHTML=order.map(i=>{const n=L()[i],c=colorOf(n);return `<button class="epad" style="background:${c}cc" data-i="${i}" data-n="${n}">${E8[n]}<small>pad ${i+1}</small></button>`}).join('');
- document.getElementById('emode').textContent=mode==='new'?'Now':'Before';
+ document.getElementById('egrid').innerHTML=order.map(i=>{const [n,lab]=BEATS_MAP[i],c=BC[n]||'#555';return `<button class="epad" style="background:${c}" data-n="${n}">${lab}<small>pad ${i+1} · note ${n}</small></button>`}).join('');
+ document.getElementById('emode').textContent='Slot 2';
 }
 function drawAll(){
  drawKit();drawPads();drawE();
