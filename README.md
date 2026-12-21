@@ -5,6 +5,9 @@ Custom, ready-to-import program presets (`.mpkmini3`) for the Akai MPK Mini MK3 
 > [!NOTE]
 > GarageBand uses the exact same MIDI drum sampler engine on both Mac and iPad. Once these presets are loaded onto your MPK Mini MK3 hardware, it works plug-and-play on both platforms — no software or configuration needed on the iPad side.
 
+> [!TIP]
+> **Also have an Akai MPD218?** See [`mpd218/`](mpd218/) for a 16-pad GarageBand preset with the same bottom row, an interactive pad map and playable beats.
+
 ---
 
 ## 💾 Download Preset Files
