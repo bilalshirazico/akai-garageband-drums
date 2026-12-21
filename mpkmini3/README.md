@@ -1,90 +1,67 @@
-# Akai MPK Mini MK3 - GarageBand Drum Presets (macOS & iPadOS)
+# MPK Mini MK3 presets for GarageBand
 
-Two ready-to-send presets for the MPK Mini MK3's 8 pads in GarageBand on Mac and iPad:
+The MPK Mini's factory drum layout has one big problem: the kick, snare and hi-hat live on Bank B, while Bank A (the one it starts on) only has toms. You can't play a basic beat without switching banks halfway through. On top of that, one of the factory pads sends a note GarageBand doesn't play at all.
 
-- **`GarageBandDrums.mpkmini3`** (Program 1, `GB DRUMS`): acoustic kits such as SoCal, Classic Studio Kit and Classic Rock.
-- **`GarageBandBeats.mpkmini3`** (Program 2, `GB BEATS`): drum-machine kits such as Classic Drum Machine (808), Trap Door and House.
+These two presets put everything you need for a groove on Bank A:
 
-Switch on the device: hold **Favorites** and press **Pad 1** (GB Drums) or **Pad 2** (GB Beats).
+- **GB Drums** (`GarageBandDrums.mpkmini3`): for acoustic kits like SoCal, Classic Studio Kit and Classic Rock. Goes in Program 1.
+- **GB Beats** (`GarageBandBeats.mpkmini3`): for drum-machine kits like the 808, Trap Door and House. Goes in Program 2.
 
-Both presets share the bottom row with the [MPD218 presets](../mpd218/), so the same fingers play the same drums on both controllers.
+To switch between them, hold **Favorites** and tap **pad 1** or **pad 2**.
+
+**[Open the interactive map →](https://bilalshirazico.github.io/akai-garageband-drums/mpkmini3/pad-map.html)** Tap a pad or a key to hear it and play along with eight beats.
 
 ![GB Drums on the MPK Mini](mpk_mini_gb_drums.png)
 
-Open `pad-map.html` in a browser for the interactive version: tap a drum, a pad or a key to hear it, switch between the two presets, and play along with eight classic beats.
+## The pads
 
-Direct downloads (right-click, Save Link As): [GarageBandDrums.mpkmini3](https://raw.githubusercontent.com/bilalshirazico/akai-garageband-drums/main/mpkmini3/GarageBandDrums.mpkmini3), [GarageBandBeats.mpkmini3](https://raw.githubusercontent.com/bilalshirazico/akai-garageband-drums/main/mpkmini3/GarageBandBeats.mpkmini3)
+Both presets share the bottom row: kick, snare, closed hi-hat, open hi-hat. That's the same as the MPD218 presets in this repo, so your fingers know where to go on either one.
 
----
+The top row changes depending on the kit:
 
-## Pad layout (Bank A)
-
-Laid out as the pads sit on the device (top row first):
-
-| Preset | | Left | | | Right |
-| :--- | :--- | :---: | :---: | :---: | :---: |
-| **GB Drums** | **Top (5-8)** | Low Tom (41) | High Tom (48) | Crash (49) | Ride (51) |
-| | **Bottom (1-4)** | **Kick (36)** | **Snare (38)** | **Closed Hi-Hat (42)** | **Open Hi-Hat (46)** |
-| **GB Beats** | **Top (5-8)** | Side Stick (37) | Hand Clap (39) | Cowbell (56) | High Tom (50) |
-| | **Bottom (1-4)** | **Kick (36)** | **Snare (38)** | **Closed Hi-Hat (42)** | **Open Hi-Hat (46)** |
+| | Pad 5 | Pad 6 | Pad 7 | Pad 8 |
+| :--- | :---: | :---: | :---: | :---: |
+| **GB Drums** | Low tom | High tom | Crash | Ride |
+| **GB Beats** | Side stick | Clap | Cowbell | High tom |
 
 ![GB Beats on the MPK Mini](mpk_mini_gb_beats.png)
 
 ## The keys play the rest of the kit
 
-Press **Octave Down** once (`OCT -1`). The lowest octave then plays the General MIDI drums in order:
+Eight pads can't hold a whole drum kit, so the keys pick up the rest. Press **Octave Down** once, and the lowest octave plays the drums in order:
 
-| Key | C | C# | D | D# | E | F | F# | G | G# | A | A# | B |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Drum** | Kick | Side Stick | Snare | Clap | Snare 2 | Low Tom | Closed HH | Floor Tom 2 | Pedal HH | Mid Tom | Open HH | Low-Mid Tom |
-| **Note** | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 |
+| C | C# | D | D# | E | F | F# | G | G# | A | A# | B |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Kick | Side stick | Snare | Clap | Snare 2 | Low tom | Closed hat | Floor tom | Pedal hat | Mid tom | Open hat | Low-mid tom |
 
----
+## Putting it on your MPK Mini
 
-## The problem this solves
+1. Close GarageBand, because it holds on to the USB connection.
+2. Open the **MPK Mini 3 Program Editor** (free from Akai).
+3. Open `GarageBandDrums.mpkmini3`, pick Program 1, and choose **File → Send Program**.
+4. Do the same with `GarageBandBeats.mpkmini3` into Program 2.
+5. On the controller, hold **Favorites** and tap **pad 1** or **pad 2**.
 
-The factory preset splits the kit across two pad banks: the kick, snare and closed hi-hat sit on Bank B, while Bank A (the default) holds only toms and extras. You can't play a basic beat without switching banks. These presets put everything for a groove on Bank A.
+Want the factory layout back? Send `Garageband.mpkmini3`.
 
-The factory Bank B pad 1 also sends note 35, which GarageBand's kits leave silent; the kick is note 36 only. Both presets use 36.
+You can also download the presets directly: [GarageBandDrums.mpkmini3](https://raw.githubusercontent.com/bilalshirazico/akai-garageband-drums/main/mpkmini3/GarageBandDrums.mpkmini3) and [GarageBandBeats.mpkmini3](https://raw.githubusercontent.com/bilalshirazico/akai-garageband-drums/main/mpkmini3/GarageBandBeats.mpkmini3) (right-click, Save Link As).
 
----
+## If something sounds off
 
-## How to load it
-
-1. Close GarageBand (it holds the USB MIDI port).
-2. Open the **MPK Mini 3 Program Editor** on your Mac.
-3. **File → Open → `GarageBandDrums.mpkmini3`**, select the Program 1 slot, then **File → Send Program**.
-4. Repeat with `GarageBandBeats.mpkmini3` into Program 2.
-5. On the controller, hold **Favorites** and press **Pad 1** or **Pad 2**.
-
-To undo, send `Garageband.mpkmini3` (the factory preset) back.
-
-## Tips
-
-- **Crash also plays a kick:** in GarageBand acoustic kits, go to **Track Settings → Recording** and turn off **Bass Drum with Cymbal**.
-- **No sound on the pads:** check the right program is active (Favorites + Pad 1 or 2) and that the Bank A/B button shows Bank A.
-
-## Finger-drummer notes
-
-Kick and snare sit bottom-left under the left hand and the hats bottom-right under the right hand, the usual finger-drumming layout. Eight pads can't hold a full kit, so the top row trades fills against accents and the keys carry the remaining toms, the pedal hat and the clap.
-
----
+- **Hitting the crash also plays a kick.** That's a GarageBand setting on the acoustic kits. Go to **Track Settings → Recording** and turn off **Bass Drum with Cymbal**.
+- **The pads make no sound.** Check the right program is loaded (Favorites + pad 1 or 2) and that you're on Bank A.
+- **Why the factory kick pad was silent:** it sent note 35, and GarageBand's kits only play the kick on note 36. Both presets use 36.
 
 ## Files
 
-| File | What it is |
-| :--- | :--- |
-| `GarageBandDrums.mpkmini3` | Acoustic preset (Program 1: `GB DRUMS`) |
-| `GarageBandBeats.mpkmini3` | Drum-machine preset (Program 2: `GB BEATS`) |
-| `Garageband.mpkmini3` | Factory preset (backup) |
-| `Untitled.mpkmini3` | Original raw device export (backup) |
-| `pad-map.html` | Interactive pad and key map with playable beats |
-| `mpk_mini_gb_drums.png`, `mpk_mini_gb_beats.png` | Pictures of each preset on the kit |
-| `MPK-mini-Quickstart-Guide-v1_3.pdf` | Akai's quick start guide |
+- `GarageBandDrums.mpkmini3` and `GarageBandBeats.mpkmini3`: the two presets.
+- `Garageband.mpkmini3`: the factory preset, and `Untitled.mpkmini3`: the original export from the device. Both are backups.
+- `pad-map.html`: the interactive map (also [online](https://bilalshirazico.github.io/akai-garageband-drums/mpkmini3/pad-map.html)).
+- `mpk_mini_gb_drums.png` and `mpk_mini_gb_beats.png`: the pictures above.
+- `MPK-mini-Quickstart-Guide-v1_3.pdf`: Akai's quick start guide.
 
-## References
+## Helpful links
 
-- [General MIDI percussion map](https://en.wikipedia.org/wiki/General_MIDI#Percussion) - Wikipedia
-- [Play the drums in GarageBand for iPad](https://support.apple.com/en-euro/guide/garageband-ipad/chs392830c2/ipados) - Apple Support
-- [How to program Akai MPK for GarageBand drums](https://www.youtube.com/watch?v=FZTibkal8d4) - Dark Roast Recording
-- [GarageBand drum mapping](https://jamstik.com/blogs/jamstik/garageband-drum-mapping-and-jamstik-midi-mapping) - Jamstik
+- [The General MIDI drum map](https://en.wikipedia.org/wiki/General_MIDI#Percussion) on Wikipedia
+- [Playing drums in GarageBand for iPad](https://support.apple.com/en-euro/guide/garageband-ipad/chs392830c2/ipados) from Apple
+- [How to program an Akai MPK for GarageBand drums](https://www.youtube.com/watch?v=FZTibkal8d4) by Dark Roast Recording
