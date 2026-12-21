@@ -73,7 +73,7 @@ Plug the MPD218 into the iPad's USB-C port. If it does not power on, hold **Note
 ### What we learned about GarageBand's kits
 
 - **Kits have different drums.** The iPad Classic Studio Kit has 13 sounds: crash, ride, ride bell, closed, open and pedal hi-hat, high, mid and low tom, kick, snare, rim shot and side stick. It has no cowbell (56), no second crash (57) and no hand clap; on that kit note 39 plays the rim shot.
-- **Each tom answers two notes.** 48 and 50 both play the high tom, 45 and 47 the mid tom, 41 and 43 the low tom, so spreading toms over 48 and 50 just doubles one drum.
+- **A tom can answer two notes.** On SoCal, 48 and 50 both play the same high tom, so putting both on pads just doubles one drum. The other tom pairs (45/47, 41/43) likely work the same way but were not tested.
 - **The 808 kits have no ride bell.** Note 53 plays a tom-like sound there.
 
 An earlier version used 56, 50 and 57 on pads 8, 12 and 14, which were silent on the Classic Studio Kit.
