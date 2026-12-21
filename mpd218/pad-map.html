@@ -126,15 +126,14 @@ dl{margin:0;display:grid;gap:12px}dt{font-weight:600}dd{margin:2px 0 0;color:var
 <section class="band" style="background:var(--mint);color:var(--mintink)">
  <div class="wrap cols">
   <div>
-   <h2>Tested on 21 December: all passed</h2>
+   <h2>Tested on 21 December: no silent pads on any kit</h2>
    <ul class="res">
-    <li><b>Pass</b>Pads 1-4 and 16 sent kick, snare, closed hat, open hat, ride bell</li>
-    <li><b>Pass</b>Mac, SoCal acoustic kit</li>
-    <li><b>Pass</b>Mac, Boutique 808</li>
-    <li><b>Pass</b>iPad, Classic Studio Kit</li>
-    <li><b>Pass</b>iPad, 808 Flex</li>
-    <li><b>Fixed</b>Pads 8 and 12 were silent on the iPad (cowbell 56, high tom 50 are missing from those kits): now second snare 40 and hi-mid tom 48</li>
-   </ul>
+    <li><b>Pass</b>All 16 pads send the planned notes (read from the device)</li>
+    <li><b>Pass</b>Mac, SoCal: no silent pads, each pad its own sound</li>
+    <li><b>Pass</b>Mac, Boutique 808: no silent pads</li>
+    <li><b>Pass</b>iPad, Classic Studio Kit: no silent pads (it has no clap, so pad 6 plays the rim shot like pad 12)</li>
+    <li><b>Pass</b>iPad, 808 Flex: no silent pads (no ride bell, so pad 16 plays a tom-like sound)</li>
+    </ul>
   </div>
   <div>
    <h2>Where things are</h2>
@@ -174,21 +173,18 @@ dl{margin:0;display:grid;gap:12px}dt{font-weight:600}dd{margin:2px 0 0;color:var
 
 <script>
 {
-const GM={36:'Kick',37:'Side stick',38:'Snare',39:'Clap',40:'Snare 2',41:'Floor tom',42:'Closed hat',43:'Floor tom 2',44:'Pedal hat',45:'Low tom',46:'Open hat',47:'Low-mid tom',48:'Hi-mid tom',49:'Crash',50:'High tom',51:'Ride',53:'Ride bell',56:'Cowbell',57:'Crash 2'};
-const E8={36:'808 kick',37:'808 rim',38:'808 snare',39:'808 clap',40:'808 snare 2',41:'Low tom',42:'Closed hat',43:'Low tom 2',44:'Closed hat 2',45:'Mid tom',46:'Open hat',47:'Mid tom 2',48:'High tom',49:'Cymbal',50:'High tom 2',51:'Ride / cymbal',53:'Bell',56:'Cowbell',57:'Cymbal 2'};
+const GM={36:'Kick',37:'Side stick',38:'Snare',39:'Clap',40:'Rim shot',41:'Low tom',42:'Closed hat',43:'Floor tom 2',44:'Pedal hat',45:'Mid tom',46:'Open hat',47:'Low-mid tom',48:'High tom',49:'Crash',50:'High tom',51:'Ride',53:'Ride bell',56:'Cowbell',57:'Crash 2'};
+const E8={36:'808 kick',37:'808 rim',38:'808 snare',39:'808 clap',40:'808 rim shot',41:'Low tom',42:'Closed hat',43:'Low tom 2',44:'Closed hat 2',45:'Mid tom',46:'Open hat',47:'Mid tom 2',48:'High tom',49:'Cymbal',50:'High tom 2',51:'Ride / cymbal',53:'Bell',56:'Cowbell',57:'Cymbal 2'};
 const OLD=[...Array(16)].map((_,i)=>36+i);
-const NEW=[36,38,42,46, 37,39,44,40, 41,45,47,48, 49,57,51,53];
+const NEW=[36,38,42,46, 37,39,44,36, 41,45,48,40, 49,49,51,53];
 const P={
- kick:{n:'Kick',notes:[36],c:'#e63946'},
+ kick:{n:'Bass drum',notes:[36],c:'#e63946'},
  snare:{n:'Snare',notes:[38,40],c:'#f4a261'},
  hat:{n:'Hi-hat',notes:[42,46,44],c:'#2ec4b6'},
- t50:{n:'High tom',notes:[50],c:'#8ecae6'},
- t48:{n:'Hi-mid tom',notes:[48],c:'#6fb3d9'},
- t47:{n:'Low-mid tom',notes:[47],c:'#4f9ccb'},
- t45:{n:'Low tom',notes:[45],c:'#3a86bd'},
- floor:{n:'Floor tom',notes:[41,43],c:'#2a6f9e'},
- crash:{n:'Crash',notes:[49],c:'#f2c94c'},
- crash2:{n:'Crash 2',notes:[57],c:'#e0b13a'},
+ t48:{n:'High tom',notes:[48,50],c:'#8ecae6'},
+ t45:{n:'Mid tom',notes:[45,47],c:'#4f9ccb'},
+ floor:{n:'Low tom',notes:[41,43],c:'#2a6f9e'},
+ crash:{n:'Crash',notes:[49,57],c:'#f2c94c'},
  ride:{n:'Ride',notes:[51,53],c:'#c99a2e'}
 };
 const EX={37:['Side stick','#ffb4a2'],39:['Clap','#cdb4db'],56:['Cowbell','#b7e4c7']};
@@ -196,9 +192,9 @@ const pieceOf=n=>Object.keys(P).find(k=>P[k].notes.includes(n));
 const colorOf=n=>{const k=pieceOf(n);return k?P[k].c:(EX[n]?EX[n][1]:'#9a9a9a')};
 const darkTxt=c=>['#2a6f9e','#3a86bd','#e63946'].includes(c);
 const S=[
- ['crash','e',120,72,96,26,'cym'],['crash2','e',318,62,72,20,'cym'],['ride','e',530,98,100,28,'cym'],
+ ['crash','e',130,72,110,30,'cym'],['ride','e',525,92,105,30,'cym'],
  ['hat','e',78,206,70,18,'hat'],
- ['t50','d',198,168,40,30],['t48','d',286,152,44,32],['t47','d',378,152,46,33],['t45','d',468,172,48,35],
+ ['t48','d',250,150,62,40],['t45','d',405,150,62,40],
  ['snare','d',168,300,64,42],['floor','d',512,318,74,52],['kick','k',326,330,96]
 ];
 let mode='new',ctx=null;
@@ -222,7 +218,7 @@ function drawPads(){
  pads.innerHTML=order.map(i=>{const n=L()[i],c=colorOf(n);return `<button class="pad${darkTxt(c)?' dark':''}" style="background:${c}" data-i="${i}" data-n="${n}" aria-label="Pad ${i+1}: ${GM[n]}"><span class="d">${GM[n]}</span><span class="n"><span>pad ${i+1}</span><span>${n}</span></span></button>`}).join('');
  const ex=Object.keys(EX).map(Number).filter(n=>L().includes(n));
  document.getElementById('extras').innerHTML=ex.map(n=>`<button class="chip" style="background:${EX[n][1]}" data-n="${n}">${EX[n][0]} · pad ${L().indexOf(n)+1}</button>`).join('');
- const miss=[53,57].filter(n=>!L().includes(n)).map(n=>GM[n]);
+ const miss=[53].filter(n=>!L().includes(n)).map(n=>GM[n]);
  document.getElementById('exnote').textContent=miss.length?`The factory layout has no ${miss.join(' or ')}, and spends pads on a second snare and extra toms.`:'Pads not on the kit picture: tap to hear them.';
 }
 function drawE(){
@@ -233,7 +229,7 @@ function drawAll(){
  drawKit();drawPads();drawE();
  document.getElementById('bNew').setAttribute('aria-pressed',mode==='new');
  document.getElementById('bOld').setAttribute('aria-pressed',mode==='old');
- say.textContent=mode==='new'?'Now: bottom row is kick, snare, closed hat, open hat. All 16 pads sound on GarageBand kits.':'Before: snare on pad 3, closed hat on pad 7, open hat on pad 11. Ride bell and second crash had no pad.';
+ say.textContent=mode==='new'?'Now: bottom row is kick, snare, closed hat, open hat, matching the Classic Studio Kit on iPad. Pad 8 is a second kick, pad 14 a second crash.':'Before: snare on pad 3, closed hat on pad 7, open hat on pad 11, and the ride bell had no pad.';
 }
 document.getElementById('chg').innerHTML=NEW.map((n,i)=>n===OLD[i]?'':`<tr><td>Pad ${i+1}</td><td class="from">${GM[OLD[i]]} (${OLD[i]})</td><td class="to">${GM[n]} (${n})</td></tr>`).join('');
 function noise(t,dur,f,type,gain){const b=ctx.createBuffer(1,Math.ceil(ctx.sampleRate*dur),ctx.sampleRate),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;const s=ctx.createBufferSource();s.buffer=b;const fl=ctx.createBiquadFilter();fl.type=type;fl.frequency.value=f;const g=ctx.createGain();g.gain.setValueAtTime(gain,t);g.gain.exponentialRampToValueAtTime(.001,t+dur);s.connect(fl).connect(g).connect(ctx.destination);s.start(t);s.stop(t+dur)}

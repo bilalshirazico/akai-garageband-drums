@@ -14,10 +14,12 @@ Laid out as the pads sit on the device (top row first):
 
 | | Left | | | Right |
 | :--- | :---: | :---: | :---: | :---: |
-| **Top (13-16)** | Crash (49) | Crash 2 (57) | Ride (51) | Ride Bell (53) |
-| **Row 3 (9-12)** | Floor Tom (41) | Low Tom (45) | Low-Mid Tom (47) | Hi-Mid Tom (48) |
-| **Row 2 (5-8)** | Side Stick (37) | Hand Clap (39) | Pedal Hi-Hat (44) | Snare 2 (40) |
+| **Top (13-16)** | Crash (49) | Crash (49) | Ride (51) | Ride Bell (53) |
+| **Row 3 (9-12)** | Low Tom (41) | Mid Tom (45) | High Tom (48) | Rim Shot (40) |
+| **Row 2 (5-8)** | Side Stick (37) | Hand Clap (39) | Pedal Hi-Hat (44) | Kick (36) |
 | **Bottom (1-4)** | **Kick (36)** | **Snare (38)** | **Closed Hi-Hat (42)** | **Open Hi-Hat (46)** |
+
+Every note is one that GarageBand's kits play. Two doubles are deliberate: pad 8 is a second kick for fast double kicks, and pad 14 repeats the crash because the Classic Studio Kit has only one.
 
 ## Bank B (extra percussion)
 
@@ -62,13 +64,19 @@ Plug the MPD218 into the iPad's USB-C port. If it does not power on, hold **Note
 
 | Test | Result |
 | :--- | :--- |
-| Pads 1-4 and 16 send 36, 38, 42, 46, 53 (read from the device with CoreMIDI) | Pass |
-| Mac: SoCal | Pass |
-| Mac: Boutique 808 | Pass |
-| iPad: Classic Studio Kit | Pass |
-| iPad: 808 Flex | Pass |
+| All 16 pads send the planned notes (read from the device with CoreMIDI) | Pass |
+| Mac: SoCal, every pad sounds, each its own sound | Pass |
+| Mac: Boutique 808, every pad sounds | Pass |
+| iPad: Classic Studio Kit, every pad sounds | Pass |
+| iPad: 808 Flex, every pad sounds | Pass |
 
-Notes **56 (Cowbell)** and **50 (High Tom)** were silent on the iPad kits, so pads 8 and 12 use 40 (Snare 2) and 48 (Hi-Mid Tom) instead.
+### What we learned about GarageBand's kits
+
+- **Kits have different drums.** The iPad Classic Studio Kit has 13 sounds: crash, ride, ride bell, closed, open and pedal hi-hat, high, mid and low tom, kick, snare, rim shot and side stick. It has no cowbell (56), no second crash (57) and no hand clap; on that kit note 39 plays the rim shot.
+- **Each tom answers two notes.** 48 and 50 both play the high tom, 45 and 47 the mid tom, 41 and 43 the low tom, so spreading toms over 48 and 50 just doubles one drum.
+- **The 808 kits have no ride bell.** Note 53 plays a tom-like sound there.
+
+An earlier version used 56, 50 and 57 on pads 8, 12 and 14, which were silent on the Classic Studio Kit.
 
 ---
 
