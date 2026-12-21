@@ -14,10 +14,10 @@ Custom, ready-to-import program presets (`.mpkmini3`) for the Akai MPK Mini MK3 
 
 This project provides **two presets** tailored to the two main drum kit types:
 
-1. 👉 **[Download GarageBandDrums.mpkmini3 (Acoustic Kit)](https://raw.githubusercontent.com/bilalshirazi/akai-mpk-mini-garageband-drums/main/GarageBandDrums.mpkmini3)** — Right-click → *Save Link As...*
+1. 👉 **[Download GarageBandDrums.mpkmini3 (Acoustic Kit)](https://raw.githubusercontent.com/bilalshirazico/akai-garageband-drums/main/GarageBandDrums.mpkmini3)** — Right-click → *Save Link As...*
    * *Best for: SoCal, Classic Studio Kit, Classic Rock, etc.*
    * *Load into: **Program Slot 1** (`GB DRUMS`)*
-2. 👉 **[Download GarageBandBeats.mpkmini3 (Drum Machine)](https://raw.githubusercontent.com/bilalshirazi/akai-mpk-mini-garageband-drums/main/GarageBandBeats.mpkmini3)** — Right-click → *Save Link As...*
+2. 👉 **[Download GarageBandBeats.mpkmini3 (Drum Machine)](https://raw.githubusercontent.com/bilalshirazico/akai-garageband-drums/main/GarageBandBeats.mpkmini3)** — Right-click → *Save Link As...*
    * *Best for: Classic Drum Machine (808), Trap Door, House, etc.*
    * *Load into: **Program Slot 2** (`GB BEATS`)*
 

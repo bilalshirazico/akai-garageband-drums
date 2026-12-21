@@ -118,3 +118,19 @@ An earlier version used 56, 50 and 57 on pads 8, 12 and 14, which were silent on
 | `mpd218_pad_map.png` | Screenshot of the pad map |
 
 The `.mpd218` file is a single MIDI SysEx message. Each of the 48 pads takes 8 bytes starting at offset `0x14`, with the note number at byte 2 of each record. The preset name is 8 ASCII bytes at offset `0x08`.
+
+## Knobs and buttons in GarageBand
+
+| Control | What it does | In GarageBand |
+|---|---|---|
+| Pads | Play notes; hit harder for louder | Works on Mac and iPad (tested) |
+| Prog Select + pad | Loads the preset in that slot (1 = GB Drums, 2 = GB Beats) | Works (tested) |
+| Pad Bank | Switches pads between banks A, B, C | Works; Bank B not tested yet |
+| Full Level | Every hit at full velocity (127) | Works; keep off for dynamics |
+| Note Repeat | Hold with a pad to retrigger it in time | Works, since it only sends notes |
+| NR Config + pad | Pads 1-4 rate 1/4-1/32, 5-8 triplets, 9-14 swing off-62%, 15 Ext Clock, 16 Tap Tempo | Device-side; leave Ext Clock off and tap the song's tempo |
+| Knobs 1-6 + Ctrl Bank | Send control change (CC) messages, 3 banks = 18 controls | Do nothing out of the box. GarageBand for Mac has no MIDI learn; a Lua controller script can link knobs to Smart Controls (see [anttikekki's MPK mini mk2 script](https://github.com/anttikekki/akai-mpk-mini-mk2-garageband-midi-controller-script)). Not built for the MPD218 yet |
+
+## Finger-drummer notes
+
+The core follows the usual finger-drumming layout: kick and snare bottom-left under the left hand, hats bottom-right under the right hand, cymbals on top. Two known compromises: the toms on pads 9-11 run low to high (a real kit runs high to low, left to right), and there is only one closed-hat pad for alternating fast hats.
