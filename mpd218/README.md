@@ -34,9 +34,7 @@ Before the change, it looked like this:
 
 ## GB Beats
 
-The 808 Flex kit on the iPad has 12 sounds laid out in a grid. GB Beats copies that grid onto the bottom three rows of pads, and the top row holds a few extras that other 808 kits use.
-
-![808 Flex on iPad](ipad_808_flex_screen.png)
+The 808 Flex kit on the iPad has 12 sounds laid out in a grid, four across and three down. GB Beats copies that grid onto the bottom three rows of pads, so the bottom three rows below are exactly what you see on the iPad. The top row holds a few extras that other 808 kits use.
 
 | | | | | |
 | :--- | :---: | :---: | :---: | :---: |
@@ -55,9 +53,19 @@ Pad 11 is each kit's own FX sound, so it sounds different on the Boutique 808 on
 4. Do the same with `GB-Beats.mpd218`, into **Slot 2**.
 5. On the MPD218, hold **Prog Select** and tap **pad 1** or **pad 2**.
 
-Want the factory layout back? Send `chroma10-factory-backup.mpd218` to Slot 1.
-
 On the iPad, plug the MPD218 into the USB-C port and open GarageBand's drums. If it won't power on, hold **Note Repeat** while you plug it in.
+
+### Want the factory layout back?
+
+The factory layout in Slot 1 just counts up from note 36, one pad at a time, so the MPD218 Editor can rebuild it for you:
+
+1. Open `GB-Drums.mpd218` in the MPD218 Editor.
+2. Choose **Tools → Auto Populate Tool**. Under **Pads**, tick **Type** and pick **Note**, then tick **Scale** and pick **Chromatic**.
+3. Set **Start** to 36, select only bank **A**, and click **Apply**.
+4. Do the same for bank **B** with Start at 52, and bank **C** with Start at 68.
+5. Click **Send to Hardware**, pick preset 1, and click **Send**.
+
+That covers Slot 1. If you want to keep what's in Slot 2, save it before you send GB Beats: choose **File → Load From Hardware**, click **Get** next to preset 2, then **File → Save As**.
 
 ## What the knobs and buttons do
 
@@ -86,8 +94,7 @@ A few things I learned along the way:
 ## Files
 
 - `GB-Drums.mpd218` and `GB-Beats.mpd218`: the two presets.
-- `chroma10-factory-backup.mpd218`: the factory preset, in case you want it back.
 - `pad-map.html`: the interactive pad map (also [online](https://bilalshirazico.github.io/akai-garageband-drums/mpd218/pad-map.html)).
-- `mpd218_pad_map.png`, `mpd218_factory_layout.png`, `ipad_808_flex_screen.png`: the pictures above.
+- `mpd218_pad_map.png` and `mpd218_factory_layout.png`: the pictures above.
 
 For the curious: a `.mpd218` file is a single MIDI SysEx message. Each of the 48 pads takes 8 bytes starting at offset `0x14`, with the note number in the third byte. The preset name is 8 characters at offset `0x08`.
