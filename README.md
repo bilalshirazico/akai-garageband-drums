@@ -28,7 +28,7 @@ Both controllers use the same bottom row, so you can switch between them without
 
 Every release says what's new and what's fixed in plain words, so you can try each change yourself. Read them on the [Releases page](https://github.com/bilalshirazico/akai-garageband-drums/releases), or in `CHANGELOG.md`, which shows up with the first release.
 
-1. A change lands on `main` with a title that starts with `feat:` (listed under **New**) or `fix:` (listed under **Fixed**). A title without one of those is left out of the notes, so check it before you squash and merge.
+1. A change lands on `main` with a title that starts with `feat:` (listed under **New**) or `fix:` (listed under **Fixed**). `perf:` (**Faster**) and `revert:` (**Undone**) are listed too. A title that starts with anything else is left out of the notes, so check it before you squash and merge.
 2. GitHub keeps one release pull request open and adds each new change to its notes.
 3. Merging that pull request is what publishes them: it updates `CHANGELOG.md`, tags the version and creates the GitHub Release.
 
