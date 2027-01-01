@@ -23,3 +23,13 @@ Two presets: GB Drums and GB Beats. The keys fill in the rest of the kit.
 GarageBand follows a standard called General MIDI, where each drum has a fixed number: 36 is the kick, 38 the snare, 42 the closed hi-hat, and so on. Akai's factory presets count up through those numbers in order, so the kit ends up scattered. These presets put each number on the pad where a drummer would reach for it: kick and snare under your left hand, hi-hats under your right, toms in the middle and cymbals on top.
 
 Both controllers use the same bottom row, so you can switch between them without relearning anything.
+
+## How release notes work
+
+Every release says what's new and what's fixed in plain words, so you can try each change yourself. Read them on the [Releases page](https://github.com/bilalshirazico/akai-garageband-drums/releases), or in `CHANGELOG.md`, which shows up with the first release.
+
+1. A change lands on `main` with a title that starts with `feat:` (listed under **New**) or `fix:` (listed under **Fixed**). A title without one of those is left out of the notes, so check it before you squash and merge.
+2. GitHub keeps one release pull request open and adds each new change to its notes.
+3. Merging that pull request is what publishes them: it updates `CHANGELOG.md`, tags the version and creates the GitHub Release.
+
+A release is cut when a build goes to a device or to TestFlight. Here, that means when new preset files go onto a controller. Merging the release pull request doesn't build or upload anything.
